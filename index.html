@@ -8,11 +8,25 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="time">00 : 00 : 00</div>
-    <div class="buttons">
-        <button id="start">Start</button>
-        <button id="stop">Stop</button>
-        <button id="reset">Reset</button>
+    <div class="card">
+        <h1 class="title">Stopwatch Timer</h1>
+        <div id="time" class="time-display">
+            <span id="minutes" class="time-part">00</span>
+            <span class="time-separator">:</span>
+            <span id="seconds" class="time-part">00</span>
+            <span class="time-separator">:</span>
+            <span id="milliseconds" class="time-part">00</span>
+        </div>
+        <div class="buttons">
+            <button id="start" class="btn btn-start">Start</button>
+            <button id="stop" class="btn btn-stop" disabled>Stop</button>
+            <button id="lap" class="btn btn-lap" disabled>Lap</button>
+            <button id="reset" class="btn btn-reset">Reset</button>
+        </div>
+        <div class="laps-container">
+            <h2 class="laps-title">Laps</h2>
+            <div id="laps-list" class="laps-list"></div>
+        </div>
     </div>
 
     <script src="script.js"></script>
